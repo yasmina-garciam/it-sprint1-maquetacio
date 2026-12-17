@@ -5,8 +5,185 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Tittle name</title>
     <!-- Aquí likeas tu html con tu css -->
+    <link rel="stylesheet" href="css/styles.css" />
   </head>
   <body>
     <!-- Aquí va tu esqueleto HTML -->
+    <!-- Estructurar contingut web utilitzant etiquetes semàntiques (< header >, < article >, etc.) per millorar l'accessibilitat i SEO. -->
+    <header>
+      <nav>
+        <img src="img/logo-dark.png" />
+        <ul class="menu">
+          <li><a href="/About">About us</a></li>
+          <li><a href="/About">Services</a></li>
+          <li><a href="/About">Use Cases</a></li>
+          <li><a href="/About">Pricing</a></li>
+          <li><a href="/About">Blog</a></li>
+          <li class="button"><a href="#">Request a quote</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <section>
+        <article>
+          <h1>Navigating the digital landscape for success</h1>
+          <p>
+            Our digital marketing agency helps businesses grow and succeed
+            online through a range of services including SEO, PPC, social media
+            marketing, and content creation.
+          </p>
+          <a>Book a consultation</a>
+        </article>
+        <figure>
+          <img src="img/img-hero.png" alt="" />
+        </figure>
+      </section>
+
+      <section>
+        <h2 class="title-accent">Services</h2>
+        <p>
+          At our digital marketing agency, we offer a range of services to help
+          businesses grow and succeed online. These services include:
+        </p>
+      </section>
+
+      <section class="grid">
+        <section class="card background-grey">
+          <article>
+            <h3>Search engine optimization</h3>
+            <a href="">Learn more</a>
+          </article>
+          <img src="img/service1.png" alt="" />
+        </section>
+        <section class="card background-accent">
+          <article>
+            <h3>Search engine optimization</h3>
+            <a href="">Learn more</a>
+          </article>
+          <img src="img/service2.png" alt="" />
+        </section>
+        <section class="card background-black">
+          <article>
+            <h3>Search engine optimization</h3>
+            <a href="">Learn more</a>
+          </article>
+          <img src="img/service3.png" alt="" />
+        </section>
+        <section class="card background-grey">
+          <article>
+            <h3>Search engine optimization</h3>
+            <a href="">Learn more</a>
+          </article>
+          <img src="img/service4.png" alt="" />
+        </section>
+      </section>
+
+      <section>
+        <h2>Our Working Process</h2>
+        <p>Step-by-Step Guide to Achieving Your Business Goals</p>
+      </section>
+      <section>
+        <article>
+          <section class="card background-accent">
+            <h1>01</h1>
+            <h2>Consultation</h2>
+            <hr />
+            <p>
+              During the initial consultation, we will discuss your business
+              goals and objectives, target audience, and current marketing
+              efforts. This will allow us to understand your needs and tailor
+              our services to best fit your requirements.
+            </p>
+          </section>
+          <section class="card background-grey">
+            <h1>02</h1>
+            <h2>Research and Strategy Development</h2>
+            <p>
+              During the initial consultation, we will discuss your business
+              goals and objectives, target audience, and current marketing
+              efforts. This will allow us to understand your needs and tailor
+              our services to best fit your requirements.
+            </p>
+          </section>
+          <section class="card background-black">
+            <h1>03</h1>
+            <h2>Implementation</h2>
+            <p>
+              During the initial consultation, we will discuss your business
+              goals and objectives, target audience, and current marketing
+              efforts. This will allow us to understand your needs and tailor
+              our services to best fit your requirements.
+            </p>
+          </section>
+        </article>
+      </section>
+
+      <section>
+        <h2>Contact Us</h2>
+        <p>Connect with Us: Let's Discuss Your Digital Marketing Needs</p>
+      </section>
+
+      <section class="contact">
+        <form action="" method="post">
+          <label>Say Hi</label>
+          <input type="radio" name="hi" />
+          <label>Get a quote</label>
+          <input type="radio" name="quote" />
+          <label>Name</label>
+          <input type="name" name="name" placeholder="Name" />
+          <label>Email</label>
+          <input type="email" name="email" placeholder="Email" />
+          <label>Message</label>
+          <textarea placeholder="Message"></textarea>
+          <input type="submit" value="Save Message" aria-label="Save Message" />
+        </form>
+        <img src="img/contact-form.png" title="" />
+      </section>
+    </main>
+
+    <footer>
+      <section>
+        <img src="img/logo-light.png" alt="Positivus" style="height: 100%" />
+        <ul class="menu-footer">
+          <li><a href="">About us</a></li>
+          <li><a href="">Services</a></li>
+          <li><a href="">Use Cases</a></li>
+          <li><a href="">Pricing</a></li>
+          <li><a href="">Blog</a></li>
+        </ul>
+        <!-- Social -->
+        <!-- Aplicar atributs bàsics d'accessibilitat (alt, aria-label) per a elements no textuals. -->
+        <ul class="social-media">
+          <li>
+            <a href=""><img src="img/social-icon-li.png" alt="LinkedIn" /></a>
+          </li>
+          <li>
+            <a href=""><img src="img/social-icon-fb.png" alt="Facebook" /></a>
+          </li>
+          <li>
+            <a href=""><img src="img/social-icon-tw.png" alt="Twitter" /></a>
+          </li>
+        </ul>
+      </section>
+      <section>
+        <article>
+          <p>Email: <a href="">info@positivus.com</a></p>
+          <p>Phone: <a href="">555-567-8901</a></p>
+          <p>
+            Address:
+            <a href="">1234 Main St, Moonstone City, Stardust State 12345</a>
+          </p>
+        </article>
+
+        <form>
+          <input type="email" name="email-news" placeholder="Email" />
+          <input type="submit" value="Subscribe to news" />
+        </form>
+      </section>
+      <hr />
+
+      <p>© 2023 Positivus. All Rights Reserved. | Privacy Policy</p>
+    </footer>
   </body>
 </html>
