@@ -1,0 +1,745 @@
+/* ========================================
+   1. VARIABLES GLOBALES
+======================================== */
+
+:root {
+  --color-dark: #191a23;
+  --color-accent: #b9ff66;
+  --color-grey: #f3f3f3;
+  --color-darkgrey: #292a32;
+  --color-light: white;
+  --radius-card: 1.875rem;
+  --radius-button: 14px;
+  --gap-default: 1rem;
+}
+
+/* ========================================
+   2. RESET Y ESTILOS GENERALES
+======================================== */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  /* Ahora 300px SON 300px */
+}
+
+html {
+  font-family: "Space Grotesk", sans-serif;
+}
+
+body {
+  width: min(1240px, calc(70% + 100px));
+  margin: 0 auto;
+  color: var(--color-dark);
+}
+
+ol,
+ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+li {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+/* Tipografía */
+
+h1 {
+  /*
+  clamp(mínimo, preferido, máximo):
+  El tamaño crece con el ancho de la ventana,
+  pero nunca baja de 2.25rem ni supera 3.75rem.
+  ============================================
+  CONVERSOR
+  https://cssclamp.com/
+  */
+  font-size: clamp(2.6875rem, 2.422rem + 1.107vw, 3.75rem);
+  font-weight: 450;
+}
+
+h2 {
+  font-size: clamp(2.25rem, 2.188rem + 0.26vw, 2.5rem);
+  font-weight: 450;
+}
+
+h3 {
+  font-size: clamp(1.625rem, 1.563rem + 0.26vw, 1.875rem);
+  font-weight: 400;
+}
+
+h4 {
+  font-size: clamp(1.125rem, 1.094rem + 0.13vw, 1.25rem);
+  font-weight: 400;
+}
+
+h5 {
+  font-size: clamp(1rem, 0.969rem + 0.13vw, 1.125rem);
+  font-weight: 400;
+}
+
+p {
+  font-size: clamp(1rem, 0.38vw + 0.91rem, 1.25rem);
+  line-height: 1.5rem;
+}
+
+a {
+  font-size: clamp(1rem, 0.38vw + 0.91rem, 1.25rem);
+  color: var(--color-dark);
+}
+
+.light-font {
+  color: var(--color-light);
+}
+
+.bold {
+  font-weight: 450;
+}
+
+/* Botones generales */
+
+.button {
+  border-radius: var(--radius-button);
+  padding: var(--gap-default);
+  text-decoration: none;
+  font-size: clamp(1rem, 0.38vw + 0.91rem, 1.25rem);
+  border: 1px solid transparent;
+  transition: background-color 0.2s;
+}
+
+.button-primary {
+  background-color: var(--color-dark);
+  color: var(--color-grey);
+}
+
+.button-secondary {
+  border: 1px solid var(--color-dark);
+}
+
+.button-tertiary {
+  background-color: var(--color-accent);
+}
+
+.button-primary:hover,
+.button-secondary:hover {
+  background-color: var(--color-accent);
+  border: 1px solid transparent;
+  color: var(--color-dark);
+}
+
+.button-tertiary:hover {
+  border: 1px solid var(--color-grey);
+  background-color: var(--color-darkgrey);
+  color: var(--color-grey);
+}
+
+/* ENCABEZADO DE SECCIÓN */
+
+/* Mobile */
+
+.section-heading {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start; /* Centrado a la izquierda */
+  gap: 2rem;
+  margin-bottom: 2rem;
+}
+
+.section-heading h2 {
+  flex-shrink: 0; /* >> Respeta el ancho del texto, evitando que se encoja */
+}
+
+.section-heading p {
+  padding-right: 0;
+}
+
+.title {
+  margin: 0;
+  color: var(--color-dark);
+  line-height: 2.6rem;
+}
+
+mark {
+  background-color: var(--color-accent); /* color del resaltado */
+  color: #111827; /* color del texto */
+  padding: 0.1em 0.25em;
+  border-radius: 0.4375rem;
+}
+
+.title > .grey {
+  background-color: var(--color-grey);
+}
+
+/* Desktop */
+
+@media (min-width: 769px) {
+  .section-heading {
+    max-width: 80%;
+    flex-direction: row;
+    align-items: center;
+  }
+}
+
+/* COLORES DE FONDO */
+
+/* Fondo verde */
+
+.background-accent {
+  background-color: var(--color-accent);
+}
+
+/* Fondo gris */
+
+.background-grey {
+  background-color: var(--color-grey);
+}
+/* Fondo gris oscuro */
+
+.background-darkgrey {
+  background-color: var(--color-darkgrey);
+}
+
+/* Fondo negro */
+
+.background-black {
+  background-color: var(--color-dark);
+  color: var(--color-light);
+}
+
+/* ========================================
+   3. HEADER Y NAVEGACIÓN
+======================================== */
+
+/* Navegación principal (base = móvil) */
+
+nav {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2rem;
+  margin: 60px 0 70px 0;
+}
+
+/* Menú de navegación (base = móvil) */
+
+.menu {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1rem;
+}
+
+.menu a {
+  text-decoration: none;
+  color: var(--color-dark);
+}
+
+.menu a:hover {
+  text-decoration: underline;
+}
+
+/* DESKTOP */
+
+@media (min-width: 1241px) {
+  nav {
+    flex-direction: row;
+    justify-content: space-between;
+    gap: var(--gap-default);
+  }
+
+  .menu {
+    flex-wrap: nowrap;
+    justify-content: flex-start;
+    gap: 2rem;
+  }
+}
+
+/* ========================================
+   4. HERO
+======================================== */
+
+.hero {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2rem;
+  margin-bottom: 5rem;
+}
+
+.hero-content {
+  flex: 1;
+  min-width: 0; /* Eliminar tamaño mínimo automático */
+  padding-right: 0;
+}
+
+.hero p,
+.hero h1 {
+  margin: 0;
+  padding-bottom: 2.188rem;
+}
+
+.hero figure {
+  flex: 1;
+  margin: 0;
+  /* Los <figure> tienen margen por defecto */
+}
+
+.hero img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* DESKTOP */
+
+@media (min-width: 769px) {
+  .hero {
+    flex-direction: row;
+  }
+
+  .hero-content {
+    padding-right: 5rem;
+  }
+}
+
+/* ========================================
+   5. SERVICES
+======================================== */
+
+/* GRID */
+
+.grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2rem;
+  grid-auto-rows: 1fr; /* Altura igual para todas */
+  margin-bottom: 5rem;
+}
+
+/* TARJETAS */
+
+.services .card {
+  min-width: 0;
+  border: 1px solid var(--color-dark);
+  border-bottom: 5px solid var(--color-dark);
+  border-radius: var(--radius-card);
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: var(--gap-default);
+}
+
+/* Imágenes de las tarjetas */
+
+.services .card > img {
+  /* No visible en mobile */
+  display: none;
+}
+
+/* Texto de las tarjetas */
+
+.card-text {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  gap: var(--gap-default);
+}
+
+.card-text a {
+  display: flex;
+  flex-direction: row;
+  gap: var(--gap-default);
+  align-items: center;
+  text-decoration: none;
+}
+
+.card-text a:hover {
+  text-decoration: underline;
+}
+
+/* DESKTOP */
+
+@media (min-width: 768px) {
+  .grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .services .card {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: stretch;
+  }
+
+  .card-text {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .services .card > img {
+    display: inline;
+    width: 45%;
+    object-fit: contain;
+    /* Para que no se salgan las imágenes de la card */
+    overflow: hidden;
+  }
+}
+
+/* ========================================
+   6. PROCESS
+======================================== */
+
+/*
+  Los pasos del proceso utilizan
+  la clase .card y las clases de fondo
+  definidas anteriormente.
+*/
+
+.process {
+  margin-bottom: 5rem;
+}
+
+.process .card {
+  min-width: 0;
+  border: 1px solid var(--color-dark);
+  border-bottom: 5px solid var(--color-dark);
+  border-radius: var(--radius-card);
+  padding: 20px;
+  display: flex;
+  gap: var(--gap-default);
+}
+
+.step-column {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: var(--gap-default);
+}
+
+.title-step > img {
+  display: none;
+}
+
+.step-column > hr {
+  border: none;
+  border-top: 2px solid var(--color-dark);
+  margin: 0;
+}
+
+.step-column > .light {
+  border: none;
+  border-top: 2px solid var(--color-grey);
+}
+
+.step-number {
+  font-size: clamp(2.25rem, 2.25vw + 1.72rem, 3.75rem);
+  margin: 0;
+  padding-top: var(--gap-default);
+}
+
+/* DESKTOP */
+
+@media (min-width: 601px) {
+  .step-row {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+  }
+
+  .title-step {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .title-step > img {
+    display: block;
+    width: 48px;
+    height: 48px;
+    padding: 0;
+  }
+
+  .step-number {
+    padding-right: var(--gap-default);
+  }
+}
+
+/* ========================================
+   7. CONTACT
+======================================== */
+
+/* Contenedor de contacto */
+
+.contact {
+  margin-bottom: 5rem;
+}
+
+.contact-form-wrapper {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-radius: 43px;
+}
+
+.contact-form-wrapper form {
+  display: flex;
+  flex-direction: column;
+  flex: 2;
+  padding: 1.875rem;
+  margin: 0;
+}
+
+.contact-form-wrapper figure {
+  flex: 1;
+  min-width: 0;
+  margin: 0;
+  display: none;
+}
+
+.contact-form-wrapper img {
+  width: 100%;
+  height: auto;
+  flex: 1;
+  margin: 0;
+}
+
+/* DESKTOP */
+
+@media (min-width: 768px) {
+  .contact-form-wrapper form {
+    padding: 60px 100px;
+  }
+
+  .contact-form-wrapper figure {
+    display: block;
+  }
+}
+
+/* Estilo Formulario */
+
+fieldset {
+  display: flex;
+  gap: 2rem;
+  padding: 0;
+  border: none;
+  margin-bottom: 2rem;
+}
+
+fieldset label {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+}
+
+/* RADIO */
+
+/* Círculo exterior */
+
+fieldset input[type="radio"] {
+  appearance: none;
+
+  width: 28px;
+  height: 28px;
+
+  border: 2px solid var(--color-dark);
+  border-radius: 50%;
+
+  background-color: var(--color-light);
+
+  display: grid;
+  place-content: center;
+
+  margin: 0;
+  cursor: pointer;
+}
+
+/* Círculo interior */
+
+fieldset input[type="radio"]::before {
+  content: "";
+
+  width: 14px;
+  height: 14px;
+
+  border-radius: 50%;
+  background-color: var(--color-accent);
+
+  transform: scale(0);
+}
+
+/* Radio seleccionado */
+
+fieldset input[type="radio"]:checked::before {
+  transform: scale(1);
+}
+
+/* Indicador de foco para teclado */
+
+fieldset input[type="radio"]:focus-visible {
+  outline: 3px solid var(--color-accent);
+  outline-offset: 3px;
+}
+
+/* Label del formulario */
+
+.form-label {
+  display: flex;
+  flex-direction: column;
+  padding-bottom: 1.5rem;
+}
+
+.form-label > label {
+  padding-bottom: 0.5rem;
+}
+
+.form-label input,
+.form-label textarea {
+  height: 3rem;
+  border: 1px solid var(--color-dark);
+  border-radius: var(--radius-button);
+  padding: 10px;
+}
+
+.form-label textarea {
+  min-height: 10rem;
+  resize: vertical; /* Para que el usuario pueda modificar el alto del textarea */
+}
+
+.form-label input:focus,
+.form-label textarea:focus {
+  outline: none; /* quita el contorno azul por defecto */
+  border-color: var(--color-accent);
+}
+
+/* ========================================
+   8. FOOTER
+======================================== */
+
+footer {
+  background-color: var(--color-dark);
+  border-radius: 45px 45px 0 0;
+  color: var(--color-grey);
+  padding: 1.875rem;
+}
+
+.footer-top {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  gap: 2rem;
+  padding-bottom: 2rem;
+}
+
+.footer-contact {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 2rem;
+  padding-bottom: 2rem;
+}
+
+/* Menú del footer */
+
+.menu-footer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+}
+
+footer a {
+  color: var(--color-grey);
+}
+
+footer a:hover {
+  color: var(--color-accent);
+  text-decoration: none;
+}
+
+/* Redes sociales */
+
+.social-media {
+  display: flex;
+  align-items: center;
+  gap: var(--gap-default);
+}
+
+/* Dirección */
+
+.footer-contact address {
+  font-style: normal;
+  font-weight: lighter;
+  flex: 1;
+  padding-right: 0;
+}
+
+/* Newsletter */
+
+.form-label-news {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--gap-default);
+  background-color: var(--color-darkgrey);
+  padding: 20px;
+  border-radius: 20px;
+  flex: 2;
+}
+
+.form-label-news input {
+  width: 100%;
+}
+
+.input-news {
+  width: 100%;
+  border-radius: var(--radius-button);
+  padding: var(--gap-default);
+  text-decoration: none;
+  font-size: clamp(1rem, 0.38vw + 0.91rem, 1.25rem);
+  border: none;
+}
+
+.form-label-news input:focus {
+  outline: none;
+}
+
+.padding {
+  padding: 20px 0;
+}
+
+/* DESKTOP */
+
+@media (min-width: 1130px) {
+  footer {
+    padding: 55px 60px 5px 60px;
+  }
+
+  .footer-top {
+    flex-direction: row;
+    gap: 1rem;
+  }
+
+  .footer-contact {
+    flex-direction: row;
+    gap: 1rem;
+  }
+
+  .menu-footer {
+    flex-direction: row;
+    gap: var(--gap-default);
+  }
+
+  .footer-contact address {
+    padding-right: 2rem;
+  }
+
+  .form-label-news {
+    flex-direction: row;
+    padding: 40px;
+  }
+}

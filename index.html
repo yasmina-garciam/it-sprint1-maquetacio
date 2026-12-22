@@ -3,91 +3,132 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Tittle name</title>
-    <!-- Aquí likeas tu html con tu css -->
+    <meta name="description" content="Digital Marketing Agency" />
+
+    <title>Positivus - Digital Marketing Agency</title>
     <link rel="stylesheet" href="css/styles.css" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&display=swap"
+      rel="stylesheet"
+    />
   </head>
   <body>
-    <!-- Aquí va tu esqueleto HTML -->
-    <!-- Estructurar contingut web utilitzant etiquetes semàntiques (< header >, < article >, etc.) per millorar l'accessibilitat i SEO. -->
-    <header>
+    <header aria-label="Main navigation">
       <nav>
-        <img src="img/logo-dark.png" />
+        <img src="assets/img/logo-dark.png" alt="Positivus logo" />
         <ul class="menu">
-          <li><a href="/About">About us</a></li>
-          <li><a href="/About">Services</a></li>
-          <li><a href="/About">Use Cases</a></li>
-          <li><a href="/About">Pricing</a></li>
-          <li><a href="/About">Blog</a></li>
-          <li class="button"><a href="#">Request a quote</a></li>
+          <li><a href="/about">About us</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="/use-cases">Use Cases</a></li>
+          <li><a href="/pricing">Pricing</a></li>
+          <li><a href="/blog">Blog</a></li>
+          <li class="button button-secondary">
+            <a href="#contact">Request a quote</a>
+          </li>
         </ul>
       </nav>
     </header>
 
-    <main>
-      <section>
-        <article>
+    <main aria-label="Main content Positivus">
+      <section class="hero">
+        <div class="hero-content">
           <h1>Navigating the digital landscape for success</h1>
           <p>
             Our digital marketing agency helps businesses grow and succeed
             online through a range of services including SEO, PPC, social media
             marketing, and content creation.
           </p>
-          <a>Book a consultation</a>
-        </article>
+          <a href="#contact" class="button button-primary"
+            >Book a consultation</a
+          >
+        </div>
         <figure>
-          <img src="img/img-hero.png" alt="" />
+          <img src="assets/img/img-hero.png" />
         </figure>
       </section>
 
-      <section>
-        <h2 class="title-accent">Services</h2>
-        <p>
-          At our digital marketing agency, we offer a range of services to help
-          businesses grow and succeed online. These services include:
-        </p>
+      <section class="services" id="services">
+        <div class="section-heading">
+          <h2 class="title"><mark>Services</mark></h2>
+          <p>
+            At our digital marketing agency, we offer a range of services to
+            help businesses grow and succeed online. These services include:
+          </p>
+        </div>
+
+        <ul class="grid">
+          <li class="card background-grey">
+            <div class="card-text">
+              <h3 class="title">
+                <mark>Search engine</mark><br />
+                <mark>optimization</mark>
+              </h3>
+              <a href=""
+                ><img src="assets/icons/icon-black2.png" />Learn more</a
+              >
+            </div>
+            <img src="assets/img/service1.png" />
+          </li>
+          <li class="card background-accent">
+            <div class="card-text">
+              <h3 class="title">
+                <mark class="grey">Pay-per-click</mark><br />
+                <mark class="grey">advertising</mark>
+              </h3>
+              <a href=""
+                ><img src="assets/icons/icon-black2.png" />Learn more</a
+              >
+            </div>
+            <img src="assets/img/service2.png" />
+          </li>
+          <li class="card background-black">
+            <div class="card-text">
+              <h3 class="title">
+                <mark class="grey">Social Media</mark><br /><mark class="grey"
+                  >Marketing</mark
+                >
+              </h3>
+              <a href=""
+                ><img src="assets/icons/icon-white2.png" /><span
+                  class="light-font"
+                  >Learn more</span
+                ></a
+              >
+            </div>
+            <img src="assets/img/service3.png" />
+          </li>
+          <li class="card background-grey">
+            <div class="card-text">
+              <h3 class="title">
+                <mark>Email</mark><br /><mark>Marketing</mark>
+              </h3>
+              <a href=""
+                ><img src="assets/icons/icon-black2.png" />Learn more</a
+              >
+            </div>
+            <img src="assets/img/service4.png" />
+          </li>
+        </ul>
       </section>
 
-      <section class="grid">
-        <section class="card background-grey">
-          <article>
-            <h3>Search engine optimization</h3>
-            <a href="">Learn more</a>
-          </article>
-          <img src="img/service1.png" alt="" />
-        </section>
-        <section class="card background-accent">
-          <article>
-            <h3>Search engine optimization</h3>
-            <a href="">Learn more</a>
-          </article>
-          <img src="img/service2.png" alt="" />
-        </section>
-        <section class="card background-black">
-          <article>
-            <h3>Search engine optimization</h3>
-            <a href="">Learn more</a>
-          </article>
-          <img src="img/service3.png" alt="" />
-        </section>
-        <section class="card background-grey">
-          <article>
-            <h3>Search engine optimization</h3>
-            <a href="">Learn more</a>
-          </article>
-          <img src="img/service4.png" alt="" />
-        </section>
-      </section>
+      <section class="process">
+        <div class="section-heading">
+          <h2 class="title"><mark>Our Working Process</mark></h2>
+          <p>Step-by-Step Guide to Achieving Your Business Goals</p>
+        </div>
 
-      <section>
-        <h2>Our Working Process</h2>
-        <p>Step-by-Step Guide to Achieving Your Business Goals</p>
-      </section>
-      <section>
-        <article>
-          <section class="card background-accent">
-            <h1>01</h1>
-            <h2>Consultation</h2>
+        <ol class="steps">
+          <li class="card step-column background-accent">
+            <div class="title-step">
+              <div class="step-row">
+                <p class="step-number">01</p>
+                <h3>Consultation</h3>
+              </div>
+              <img src="assets/icons/plus-icon.png" />
+            </div>
             <hr />
             <p>
               During the initial consultation, we will discuss your business
@@ -95,95 +136,164 @@
               efforts. This will allow us to understand your needs and tailor
               our services to best fit your requirements.
             </p>
-          </section>
-          <section class="card background-grey">
-            <h1>02</h1>
-            <h2>Research and Strategy Development</h2>
+          </li>
+          <li class="card step-column background-grey">
+            <div class="title-step">
+              <div class="step-row">
+                <p class="step-number">02</p>
+                <h3>Research and Strategy Development</h3>
+              </div>
+              <img src="assets/icons/plus-icon.png" />
+            </div>
+            <hr />
             <p>
               During the initial consultation, we will discuss your business
               goals and objectives, target audience, and current marketing
               efforts. This will allow us to understand your needs and tailor
               our services to best fit your requirements.
             </p>
-          </section>
-          <section class="card background-black">
-            <h1>03</h1>
-            <h2>Implementation</h2>
+          </li>
+          <li class="card step-column background-black">
+            <div class="title-step">
+              <div class="step-row">
+                <p class="step-number">03</p>
+                <h3>Implementation</h3>
+              </div>
+              <img src="assets/icons/plus-icon.png" />
+            </div>
+            <hr class="light" />
             <p>
               During the initial consultation, we will discuss your business
               goals and objectives, target audience, and current marketing
               efforts. This will allow us to understand your needs and tailor
               our services to best fit your requirements.
             </p>
-          </section>
-        </article>
+          </li>
+        </ol>
       </section>
 
-      <section>
-        <h2>Contact Us</h2>
-        <p>Connect with Us: Let's Discuss Your Digital Marketing Needs</p>
-      </section>
+      <section class="contact" id="contact">
+        <div class="section-heading">
+          <h2 class="title"><mark>Contact Us</mark></h2>
+          <p>Connect with Us: Let's Discuss Your Digital Marketing Needs</p>
+        </div>
 
-      <section class="contact">
-        <form action="" method="post">
-          <label>Say Hi</label>
-          <input type="radio" name="hi" />
-          <label>Get a quote</label>
-          <input type="radio" name="quote" />
-          <label>Name</label>
-          <input type="name" name="name" placeholder="Name" />
-          <label>Email</label>
-          <input type="email" name="email" placeholder="Email" />
-          <label>Message</label>
-          <textarea placeholder="Message"></textarea>
-          <input type="submit" value="Save Message" aria-label="Save Message" />
-        </form>
-        <img src="img/contact-form.png" title="" />
+        <div class="contact-form-wrapper background-grey">
+          <form action="" method="post">
+            <fieldset aria-label="Choose the reason of contact">
+              <label
+                ><input type="radio" name="reason" value="hi" /> Say Hi</label
+              >
+              <label>
+                <input type="radio" name="reason" value="quote" /> Get a quote
+              </label>
+            </fieldset>
+
+            <div class="form-label">
+              <label for="name">*Name</label>
+              <input type="text" id="name" name="name" placeholder="Name" />
+            </div>
+
+            <div class="form-label">
+              <label for="email">*Email</label>
+              <input
+                type="email"
+                id="email"
+                name="email"
+                placeholder="Email"
+                required
+              />
+            </div>
+
+            <div class="form-label">
+              <label for="message">Message</label>
+              <textarea
+                id="message"
+                name="message"
+                placeholder="Message"
+                required
+              ></textarea>
+            </div>
+
+            <input
+              class="button button-primary"
+              type="submit"
+              value="Send Message"
+              aria-label="Send Message"
+            />
+          </form>
+          <figure>
+            <img src="assets/img/contact-form.png" />
+          </figure>
+        </div>
       </section>
     </main>
 
-    <footer>
-      <section>
-        <img src="img/logo-light.png" alt="Positivus" style="height: 100%" />
-        <ul class="menu-footer">
-          <li><a href="">About us</a></li>
-          <li><a href="">Services</a></li>
-          <li><a href="">Use Cases</a></li>
-          <li><a href="">Pricing</a></li>
-          <li><a href="">Blog</a></li>
+    <footer aria-label="Main footer">
+      <section class="footer-top">
+        <img
+          src="assets/img/logo-light.png"
+          alt="Positivus logo"
+          style="height: 100%"
+        />
+        <ul class="menu-footer" aria-label="Footer navigation">
+          <li><a href="/about">About us</a></li>
+          <li><a href="/services">Services</a></li>
+          <li><a href="/use-cases">Use Cases</a></li>
+          <li><a href="/pricing">Pricing</a></li>
+          <li><a href="/blog">Blog</a></li>
         </ul>
-        <!-- Social -->
-        <!-- Aplicar atributs bàsics d'accessibilitat (alt, aria-label) per a elements no textuals. -->
-        <ul class="social-media">
-          <li>
-            <a href=""><img src="img/social-icon-li.png" alt="LinkedIn" /></a>
+        <ul class="social-media" aria-label="Social Media">
+          <li aria-label="LinkedIn">
+            <a href=""
+              ><img src="assets/icons/social-icon-li.png" alt="LinkedIn"
+            /></a>
           </li>
           <li>
-            <a href=""><img src="img/social-icon-fb.png" alt="Facebook" /></a>
+            <a href=""
+              ><img src="assets/icons/social-icon-fb.png" alt="Facebook"
+            /></a>
           </li>
           <li>
-            <a href=""><img src="img/social-icon-tw.png" alt="Twitter" /></a>
+            <a href=""
+              ><img src="assets/icons/social-icon-tw.png" alt="Twitter"
+            /></a>
           </li>
         </ul>
       </section>
-      <section>
-        <article>
-          <p>Email: <a href="">info@positivus.com</a></p>
-          <p>Phone: <a href="">555-567-8901</a></p>
-          <p>
-            Address:
-            <a href="">1234 Main St, Moonstone City, Stardust State 12345</a>
-          </p>
-        </article>
 
-        <form>
-          <input type="email" name="email-news" placeholder="Email" />
-          <input type="submit" value="Subscribe to news" />
+      <section class="footer-contact">
+        <address>
+          <p class="bold"><mark>Contact us:</mark></p>
+          <p>
+            Email: <a href="mailto:info@positivus.com">info@positivus.com</a>
+          </p>
+          <p>Phone: <a href="tel:5555678901">555-567-8901</a></p>
+          <p>Address: 1234 Main St, Moonstone City, Stardust State 12345</p>
+        </address>
+
+        <form class="form-label-news">
+          <input
+            class="input-news"
+            type="email"
+            id="news-email"
+            name="email-news"
+            placeholder="Email"
+          />
+          <input
+            class="button button-tertiary"
+            type="submit"
+            value="Subscribe to news"
+          />
         </form>
       </section>
+
       <hr />
 
-      <p>© 2023 Positivus. All Rights Reserved. | Privacy Policy</p>
+      <p class="padding">
+        © 2023 Positivus. All Rights Reserved. |
+        <a href="/privacy">Privacy Policy</a>
+      </p>
     </footer>
   </body>
 </html>
